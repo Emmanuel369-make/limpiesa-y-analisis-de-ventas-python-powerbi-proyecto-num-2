@@ -1,0 +1,41 @@
+# Requerimientos del Proyecto
+
+## Objetivo
+
+Realizar el proceso completo de limpieza, análisis y visualización de una base de datos de ventas utilizando Python (Pandas) y Power BI.
+
+## Requerimientos funcionales
+
+- Cargar la base de datos desde un archivo Excel.
+- Identificar y corregir valores nulos.
+- Corregir formatos de fecha.
+- Eliminar registros duplicados.
+- Corregir inconsistencias en nombres de vendedores.
+- Corregir inconsistencias entre productos y categorías.
+- Validar la coherencia entre ciudad, departamento y región.
+- Detectar y tratar cantidades y precios inválidos.
+- Exportar una versión limpia de la base de datos.
+- Realizar un análisis exploratorio utilizando Pandas.
+- Construir un dashboard interactivo en Power BI.
+
+## Herramientas utilizadas
+
+- Python
+- Pandas
+- Google Colab
+- Microsoft Excel
+- Power BI
+
+## Archivos del proyecto
+
+- Ventas_para_limpiar.xlsx
+- Ventas_limpias.xlsx
+- correccion_ventas.ipynb
+- analisis_ventas_corregidas.ipynb
+- analisis_ventas_dashboard.pbix
+
+## Resultados esperados
+
+- Base de datos completamente limpia.
+- Análisis exploratorio de las ventas.
+- Dashboard interactivo para la visualización de indicadores.
